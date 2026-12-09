@@ -1,2 +1,2 @@
 # YanSim-opimizer
-yansim game optimizer 
+Yandere Simulator game optimizer 
