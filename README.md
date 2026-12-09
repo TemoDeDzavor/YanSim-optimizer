@@ -6,5 +6,6 @@ Instruction:
 2. Unzip file.
 3. Open Yandere simulator folder.
 4. Go to YandereSimulator\YandereSimulator_Data\Managed.
-5. Swap official Assembly-CSharp.dll with downloaded file.
-6. Run Yandere simulator.
+5. Save official Assembly-CSharp.dll file.
+6. Swap official Assembly-CSharp.dll with downloaded file.
+7. Run Yandere simulator.
