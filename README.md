@@ -1,4 +1,4 @@
-# YanSim-opimizer
+# YanSim-optimizer
 Yandere Simulator game optimizer 
 
 Instruction:
